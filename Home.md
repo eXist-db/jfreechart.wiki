@@ -1,1 +1,1 @@
-Welcome to the jfreechart wiki!
+Welcome to the wiki of the exist-db JFreeChart extension!
