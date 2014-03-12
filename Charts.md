@@ -1,4 +1,4 @@
-Not all JFreeChart types are available (yet). Currently the following charts are available:
+Not all [JFreeChart chart types](http://www.jfree.org/jfreechart/api/javadoc/org/jfree/chart/ChartFactory.html) are available (yet). Currently the following charts are available:
 
 * AreaChart
 * BarChart,
