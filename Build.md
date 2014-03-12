@@ -10,7 +10,10 @@ ant setup
 
 # build extension into 'dist'
 ant
+```
 
+The generated files can be deleted via
+```bash
 # delete all build results
 ant clean
 ```
