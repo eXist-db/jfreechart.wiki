@@ -1,5 +1,7 @@
-To build the extension '[ant](https://ant.apache.org/)' is required.
-Sources can be downloaded from GitHub using 'git' or the 'Download ZIP' button on the GitHub repository page.
+To build the extension '[ant](https://ant.apache.org/)' is required. 
+The build script requires an eXist-db instance to be available; configure the ```EXIST_HOME``` location in the ```build.properties``` file.
+
+Sources of the extension can be downloaded from GitHub using a 'git' client or via the 'Download ZIP' button on the GitHub repository page.
 
 Build instructions:
 ```bash
