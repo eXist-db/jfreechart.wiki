@@ -1,5 +1,8 @@
-Not all JFreeChart types are available (yet). At present the following charts are available:
+Not all JFreeChart types are available (yet). Currently the following charts are available:
 
+* AreaChart
+* BarChart,
+* BarChart3D
 * LineChart
 * LineChart3D
 * MultiplePieChart
@@ -7,6 +10,7 @@ Not all JFreeChart types are available (yet). At present the following charts ar
 * PieChart
 * PieChart3D
 * RingChart
+* SpiderWebChart
 * StackedAreaChart
 * StackedBarChart
 * StackedBarChart3D
