@@ -38,8 +38,63 @@
             <td> </td>
         </tr>
         <tr>
+            <td> domainAutoRangeIncludesZero </td>
+            <td> Boolean, if zero should be included in auto range or not for the domain axis. Default is true. (NumberAxis only)</td>
+            <td> </td>
+        </tr>
+        <tr>
             <td> domainAxisLabel </td>
             <td> the label for the category axis </td>
+            <td> </td>
+        </tr>
+        <tr>
+            <td> domainGridlinesVisible </td>
+            <td> Boolean, if gridlines should be visible for the domain axis. Default false. </td>
+            <td> </td>
+        </tr>
+        <tr>
+            <td> domainIntegerTickUnits </td>
+            <td> Boolean, if domain axis tick units shuld be shown. Default false. (NumberAxis only) </td>
+            <td> </td>
+        </tr>
+        <tr>
+            <td> domainLowerBound </td>
+            <td> The lower bound for domain axis. (NumberAxis only) </td>
+            <td> </td>
+        </tr>
+        <tr>
+            <td> domainLowerMargin </td>
+            <td> The lower margin for domain axis. (NumberAxis only) </td>
+            <td> </td>
+        </tr>
+        <tr>
+            <td> domainUpperBound </td>
+            <td> The upper bound for domain axis. (NumberAxis only) </td>
+            <td> </td>
+        </tr>
+        <tr>
+            <td> domainLowerMargin </td>
+            <td> The upper margin for domain axis. (NumberAxis only) </td>
+            <td> </td>
+        </tr>
+        <tr>
+            <td> domainZeroBaselineVisible </td>
+            <td> Boolean, if the zero baseline should be visible for the domain axis. Default true. (NumberAxis only) </td>
+            <td> </td>
+        </tr>
+        <tr>
+            <td> dotHeight </td>
+            <td> ScatterPlot: The height in pixels of the dot. </td>
+            <td> </td>
+        </tr>
+        <tr>
+            <td> dotWidth </td>
+            <td> ScatterPlot: The width in pixels of the dot. </td>
+            <td> </td>
+        </tr>
+        <tr>
+            <td> foregroundAlpha </td>
+            <td> The foreground alpha transparency level as float between 0.0f and 1.0f. </td>
             <td> </td>
         </tr>
         <tr>
@@ -68,6 +123,11 @@
             <td> "Horizontal" (default) or "Vertical" </td>
         </tr>
         <tr>
+            <td> outlineVisible </td>
+            <td> Plot: (Boolean to show section outlines. Default true.) </td>
+            <td> </td>
+        </tr>
+        <tr>
             <td> pieSectionLabel </td>
             <td> (see <a href="http://www.jfree.org/jfreechart/api/javadoc/org/jfree/chart/labels/StandardPieSectionLabelGenerator.html#StandardPieSectionLabelGenerator%28java.lang.String,%20java.text.NumberFormat,%20java.text.NumberFormat%29">javadoc</a>) </td>
             <td> </td>
@@ -78,18 +138,43 @@
             <td> </td>
         </tr>
         <tr>
+            <td> pieSectionOutlinesVisible </td>
+            <td> Plot: (Boolean to show section outlines. Default true.) </td>
+            <td> </td>
+        </tr>
+        <tr>
             <td> pieSectionPercentFormat </td>
             <td> (see <a href="http://www.jfree.org/jfreechart/api/javadoc/org/jfree/chart/labels/StandardPieSectionLabelGenerator.html#StandardPieSectionLabelGenerator%28java.lang.String,%20java.text.NumberFormat,%20java.text.NumberFormat%29">javadoc</a>) </td>
             <td> </td>
         </tr>
         <tr>
-            <td> plotBackgroundColor </td>
-            <td> (#) </td>
+            <td> pieShadowColor </td>
+            <td> Plot: (Can also be null)</td>
             <td></td>
+        </tr>
+        <tr>
+            <td> plotBackgroundColor </td>
+            <td> (#) (Can also be null)</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td> rangeAutoRangeIncludesZero </td>
+            <td> Boolean, if zero should be included in auto range or not for range axis. Default is true. </td>
+            <td> </td>
         </tr>
         <tr>
             <td> rangeAxisLabel </td>
             <td> the label for the value axis </td>
+            <td> </td>
+        </tr>
+        <tr>
+            <td> rangeGridlinesVisible </td>
+            <td> Boolean, if gridlines should be visible for range axis. Default false. </td>
+            <td> </td>
+        </tr>
+        <tr>
+            <td> domainIntegerTickUnits </td>
+            <td> Boolean, if domain axis tick units shuld be shown. Default false. (NumberAxis only) </td>
             <td> </td>
         </tr>
         <tr>
@@ -101,6 +186,11 @@
             <td> rangeUpperBound </td>
             <td> (#) </td>
             <td></td>
+        </tr>
+        <tr>
+            <td> rangeZeroBaselineVisible </td>
+            <td> Boolean, if the zero baseline should be visible for the range axis. Default true. </td>
+            <td> </td>
         </tr>
         <tr>
             <td> sectionColors </td>
