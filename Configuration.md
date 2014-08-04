@@ -123,8 +123,13 @@
             <td> "Horizontal" (default) or "Vertical" </td>
         </tr>
         <tr>
+            <td> outlineColor </td>
+            <td> Plot: (Can also be null)</td>
+            <td></td>
+        </tr>
+        <tr>
             <td> outlineVisible </td>
-            <td> Plot: (Boolean to show section outlines. Default true.) </td>
+            <td> Plot: (Boolean to show plot outlines. Default true.) </td>
             <td> </td>
         </tr>
         <tr>
