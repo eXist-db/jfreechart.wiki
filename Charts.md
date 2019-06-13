@@ -5,9 +5,9 @@ Currently we support the following datasets [CategoryDataset](http://www.jfree.o
 * BarChart3D
 * BubbleChart
 * LineChart
-* LineChart3D
+* LineChart3D (removed since jfreechart 1.5)
 * MultiplePieChart
-* MultiplePieChart3D
+* MultiplePieChart3D (removed since jfreechart 1.5)
 * PieChart
 * PieChart3D
 * RingChart
@@ -15,7 +15,7 @@ Currently we support the following datasets [CategoryDataset](http://www.jfree.o
 * SpiderWebChart
 * StackedAreaChart
 * StackedBarChart
-* StackedBarChart3D
+* StackedBarChart3D (removed since jfreechart 1.5)
 * WaterfallChart
 * XYAreaChart
 * XYBarChart
